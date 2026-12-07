@@ -5,6 +5,7 @@ Site statique (HTML/CSS/JS), sans PHP ni base de données, servi par un héberge
 ## Déploiement
 
 - La branche `main` est déployée automatiquement sur l'hébergement OVH (intégration Git OVH + webhook GitHub, clé de déploiement en lecture seule).
+- En cas de doute, l'historique des déploiements est visible dans l'espace client OVH : Hébergement > Multisite > ⋮ > Git > « Voir les derniers logs ». Le bouton « Déployer » relance un déploiement manuel.
 - Aucune modification directe sur `main` : tout passe par une pull request.
 
 ## Structure
